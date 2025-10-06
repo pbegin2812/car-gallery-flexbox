@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Ma Galerie</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      background-color: #fff;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background-color: white;
+      padding: 10px;
+      border-radius: 10px;
+      margin: 10px;
+    }
+
+    .navbar a {
+      text-decoration: none;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+
+    .navbar a:nth-child(1),
+    .navbar a:nth-child(3) {
+      background-color: #4c6ef5; /* bleu */
+    }
+
+    .navbar a:nth-child(2) {
+      background-color: #ff6b6b; /* rouge */
+    }
+
+    h2 {
+      text-align: left;
+      margin-left: 40px;
+      margin-top: 30px;
+      font-size: 28px;
+    }
+
+    h2 span {
+      float: right;
+      font-size: 16px;
+      margin-right: 40px;
+      color: #555;
+    }
+
+    hr {
+      width: 90%;
+      margin: auto;
+      margin-bottom: 20px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 10px;
+      padding: 20px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    .load-btn {
+      background-color: #4c6ef5;
+      color: white;
+      border: none;
+      padding: 10px 25px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      margin: 20px 0 40px;
+    }
+
+    .load-btn:hover {
+      background-color: #3b5bdb;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="navbar">
+    <a href="#">My Gallery</a>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+  </div>
+
+  <h2>My photos <span>44 items</span></h2>
+  <hr>
+
+  <div class="gallery">
+    <img src="assets/72be39689e2af1b50906be10f1765afb502ded0d.png" alt="Bus ancien">
+    <img src="assets/6bd465a903ab55f73997cbc4f322c1af19784ae3.png" alt="Coccinelle">
+    <img src="assets/cebd847066ddc19a2b831183afa559a897a88ff6.png" alt="Ford ancienne">
+    <img src="assets/2598bb2868e54f10eb14b10aaaa421c5d7c51dbd.png" alt="Chevelle rouge">
+  </div>
+
+  <button class="load-btn">Load more...</button>
+
+</body>
+</html>
